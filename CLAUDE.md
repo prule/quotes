@@ -57,3 +57,27 @@ It is plain HTML/CSS/vanilla JS with **no framework, no build step, and no bundl
 - **Instagram video embeds fail in Safari** due to Intelligent Tracking Prevention (ITP),
   which blocks the cross-site cookies/scripts the embed needs. Use **text-only Instagram posts**
   and **YouTube Shorts** for video instead.
+
+## Engineering rules
+
+Follow the engineering rules, loaded here from `engineering-rules/`. Say so before deviating.
+
+@engineering-rules/rules/core.md
+@engineering-rules/rules/security.md
+@engineering-rules/rules/testing.md
+@engineering-rules/rules/docs.md
+@engineering-rules/rules/web.md
+
+`engineering-rules/` is vendored from github.com/prule/engineering-rules. **Never edit it here.** Change it upstream, then pull with `git subtree pull --prefix engineering-rules https://github.com/prule/engineering-rules.git main --squash`. A PR that pulls it gets a merge commit, not a squash, so the `git-subtree-split` line survives for the next pull.
+
+## Deviations from the rules
+
+- The rules are in `engineering-rules/`, not `docs/rules/`, because GitHub Pages publishes everything in `docs/`. Put ADRs and other internal docs outside `docs/` for the same reason.
+- No framework, package manager or build step, on purpose: plain HTML, CSS and JavaScript, so `web.md`'s Vite, React and pnpm don't apply. `app.md`, `operations.md` and `subsystems.md` aren't loaded: this is a static site with no service behind it.
+
+## Not yet aligned with the rules
+
+These predate the engineering rules. They are gaps to close, not choices; do not copy them.
+
+- No `./run` script, `.editorconfig`, `renovate.json` or `sonar-project.properties`.
+- No tests, formatter, linter, commit hooks or CI.
