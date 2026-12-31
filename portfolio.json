@@ -1,0 +1,9 @@
+{
+  "name": "Daily Motivation Quotes",
+  "description": "A fresh dose of motivation every day. Hand-picked quotes to start your morning with the right mindset.",
+  "url": "https://www.dailymotivationquotes.com",
+  "github": "https://github.com/prule/quotes",
+  "screenshot": "screenshots/quotes.webp",
+  "screenshotAlt": "Daily Motivation Quotes screenshot",
+  "order": 16
+}
