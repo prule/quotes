@@ -1,4 +1,3 @@
-
 # The Cinderella Man: James J. Braddock's Rise from the Breadline to the Title
 
 ## Hell's Kitchen to the Heavyweight Ranks
@@ -59,7 +58,7 @@ Sportswriter Damon Runyon gave him a nickname that stuck: **The Cinderella Man**
 
 After losing his title to Joe Louis in 1937 — with Louis later calling Braddock "the most courageous man I ever fought" — Braddock retired, and he and Mae used his boxing income to buy a home where they spent the rest of their lives together.
 
-He was inducted into the International Boxing Hall of Fame in 2001, and James J. Braddock North Hudson Park in New Jersey is named in his honour. In 2005, Ron Howard brought his story to the screen with Russell Crowe in the title role of *Cinderella Man*.
+He was inducted into the International Boxing Hall of Fame in 2001, and James J. Braddock North Hudson Park in New Jersey is named in his honour. In 2005, Ron Howard brought his story to the screen with Russell Crowe in the title role of _Cinderella Man_.
 
 But no film could quite capture the full weight of it: a man who started with nothing, lost even that, and still found a way to go the distance.
 

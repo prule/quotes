@@ -1,4 +1,3 @@
-
 # The Girl Who Was Told She'd Never Walk — Then Became the Fastest Woman on Earth
 
 ## A Fragile Start
@@ -59,7 +58,7 @@ Rudolph was inducted into the National Track and Field Hall of Fame in 1980 and 
 
 She passed away from brain cancer in 1994, aged 54. But the story she left behind — of a paralysed child from rural Tennessee who became the world's fastest woman — remains one of the most extraordinary in the history of human achievement.
 
-*"The triumph can't be had without the struggle."* — Wilma Rudolph
+_"The triumph can't be had without the struggle."_ — Wilma Rudolph
 
 ---
 

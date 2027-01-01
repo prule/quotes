@@ -7,11 +7,13 @@ Cloudflare Web Analytics offers a free, privacy-first (cookieless) beacon that w
 ## Goals / Non-Goals
 
 **Goals:**
+
 - Record page views and visitor/referrer data for all published pages.
 - Keep the integration cookieless and dependency-free in the codebase.
 - Make it trivial to add the beacon to any future page.
 
 **Non-Goals:**
+
 - Custom event tracking, funnels, or per-quote analytics.
 - Moving DNS/hosting onto Cloudflare's proxy (orange-cloud) — not required for the JS beacon.
 - Any server-side or build-time instrumentation.
@@ -24,8 +26,11 @@ Cloudflare Web Analytics offers a free, privacy-first (cookieless) beacon that w
 - **Snippet shape:**
   ```html
   <!-- Cloudflare Web Analytics -->
-  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token": "REPLACE_WITH_TOKEN"}'></script>
+  <script
+    defer
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "REPLACE_WITH_TOKEN"}'
+  ></script>
   <!-- End Cloudflare Web Analytics -->
   ```
 - **Token acquisition is a manual, one-time step** performed in the Cloudflare dashboard (Analytics & Logs → Web Analytics → Add a site → enter hostname) before editing the files. The real token replaces `REPLACE_WITH_TOKEN`.

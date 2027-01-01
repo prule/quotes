@@ -2,11 +2,11 @@
 
 ## The Struggling Actor Before the Fame
 
-Before *Rocky*, Sylvester Stallone's Hollywood story was less inspiring film and more cautionary tale. Born in the gritty world of New York's working class, Stallone worked all kinds of odd jobs — from a film theatre usher to a zoo cleaner — while trying to work on his skills as an actor, but he failed to get anything more than bit parts in forgettable productions.
+Before _Rocky_, Sylvester Stallone's Hollywood story was less inspiring film and more cautionary tale. Born in the gritty world of New York's working class, Stallone worked all kinds of odd jobs — from a film theatre usher to a zoo cleaner — while trying to work on his skills as an actor, but he failed to get anything more than bit parts in forgettable productions.
 
 "Early in my acting career, I realized the only way I would ever prove myself was to create my own role in my own script," Stallone recalled. "On my 29th birthday, I had $106 in the bank."
 
-He had even auditioned to be an extra in *The Godfather*, saying: "I couldn't even get cast as an Italian. I said, 'If there is one movie I can definitely get into, it would be *The Godfather* because there's a party scene and there's three hundred guests.'"
+He had even auditioned to be an extra in _The Godfather_, saying: "I couldn't even get cast as an Italian. I said, 'If there is one movie I can definitely get into, it would be _The Godfather_ because there's a party scene and there's three hundred guests.'"
 
 ---
 
@@ -20,11 +20,11 @@ Though Wepner ultimately lost, his tenacity and determination left a profound im
 
 ## Writing the Script in Three (Very Rough) Days
 
-Stallone wrote the screenplay for *Rocky* in three and a half days — but the result was far from the beloved film we know today.
+Stallone wrote the screenplay for _Rocky_ in three and a half days — but the result was far from the beloved film we know today.
 
 As Stallone admitted to AARP: "When people say, 'You wrote the screenplay in three days,' I say I wrote a spine. And then it just continued to branch out into something better, more empathetic. No, the original was rough."
 
-Just how rough? In the first draft, Rocky was not a nice character at all — not even a boxer. He was just a thug. The early version depicted Rocky as a "thuggish" character inspired by Martin Scorsese's crime drama *Mean Streets*.
+Just how rough? In the first draft, Rocky was not a nice character at all — not even a boxer. He was just a thug. The early version depicted Rocky as a "thuggish" character inspired by Martin Scorsese's crime drama _Mean Streets_.
 
 ### The Moment His Wife Changed the Film's Destiny
 
@@ -44,7 +44,7 @@ Producers saw something special in the story and offered Stallone $75,000 for th
 
 For Stallone, that was non-negotiable. "I can't sell it outright," he insisted. "I wrote it for me, and I have to do it." The offer climbed to $125,000, then $300,000 — more money than Stallone had ever seen in his life. Still, he refused. "I would sooner burn the thing than have anyone else play Rocky Balboa. Not for a million dollars."
 
-The financial stakes were staggering — Stallone was so broke he had to sell his dog just to afford food. He later used his earnings from *Rocky* to buy his dog back — for $15,000.
+The financial stakes were staggering — Stallone was so broke he had to sell his dog just to afford food. He later used his earnings from _Rocky_ to buy his dog back — for $15,000.
 
 After a long negotiation, the producers finally agreed to cast Stallone — but the film would be made on a shoestring budget of around $1 million.
 
@@ -52,9 +52,9 @@ After a long negotiation, the producers finally agreed to cast Stallone — but 
 
 ## The Film That Defied All Odds
 
-Directed by John G. Avildsen and shot in 28 days, *Rocky* divided critics between raves and pans — but it became the sleeper hit of the year, making Stallone a rich man and a bonafide star.
+Directed by John G. Avildsen and shot in 28 days, _Rocky_ divided critics between raves and pans — but it became the sleeper hit of the year, making Stallone a rich man and a bonafide star.
 
-At the Academy Awards, *Rocky* defied expectations by going up against acclaimed films like *Taxi Driver*, *Network*, and *All the President's Men* — and won three Oscars: Best Picture, Best Director, and Best Film Editing.
+At the Academy Awards, _Rocky_ defied expectations by going up against acclaimed films like _Taxi Driver_, _Network_, and _All the President's Men_ — and won three Oscars: Best Picture, Best Director, and Best Film Editing.
 
 The franchise has since made over $1.8 billion across 9 films, and in 2006, Stallone's original screenplay was selected by the Writers Guild of America as the 78th best screenplay of all time.
 

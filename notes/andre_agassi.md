@@ -8,7 +8,7 @@ Those results weren't quite what we need. Let me search for a more compelling sp
 
 So much of Andre Agassi's life has been spent in the public eye — the highs and lows, the transformation from tennis brat to elder statesman — that it was possible to wonder how much more there was to be said. Plenty, it turns out.
 
-The most startling revelation in his autobiography *Open* wasn't the drugs. It was this: Agassi had always hated tennis "with a dark and secret passion" because of his overbearing father.
+The most startling revelation in his autobiography _Open_ wasn't the drugs. It was this: Agassi had always hated tennis "with a dark and secret passion" because of his overbearing father.
 
 Born on April 29, 1970, Agassi first picked up a racket when he was a toddler at the insistence of his father — an immigrant from Iran and a former Olympic boxer — who made Agassi practice for hours at the family's Las Vegas home. There was never a conversation about whether young Andre wanted this life. It was simply imposed on him.
 
@@ -70,7 +70,7 @@ He married Steffi Graf. He became a father. He found, for the first time, a life
 
 "It fits with the story arc of his redemption," one observer noted. But the redemption wasn't for public consumption — it was deeply personal. The transformation wasn't from failure to success. It was from a life lived for others to a life finally lived for himself.
 
-*"Getting to the end of myself. Staring across that abyss. Feeling so useless that a gust of wind would blow you off the edge."* That, Agassi said, was where the real journey began.
+_"Getting to the end of myself. Staring across that abyss. Feeling so useless that a gust of wind would blow you off the edge."_ That, Agassi said, was where the real journey began.
 
 ---
 

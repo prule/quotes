@@ -76,7 +76,7 @@ She also became the first woman to join "The Giving Pledge" — the movement fou
 
 From door-to-door fax machine sales to a billion-dollar empire — with no business degree, no investors, no industry connections, and nothing but $5,000 and the refusal to accept "no."
 
-*"Start small, think big, scale fast."* — Sara Blakely
+_"Start small, think big, scale fast."_ — Sara Blakely
 
 ---
 
