@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Project tasks: ./run <task>
+#
+#   setup   install pinned dev tools, Chromium, and git hooks
+#   dev     serve docs/ locally at http://127.0.0.1:4173
+#   build   write docs/version.json from git metadata
+#   test    format and fix, lint, build, unit tests, and E2E tests
+#   verify  the done-check: check only, never rewrites
+set -euo pipefail
+cd "$(dirname "$0")"
+
+task="${1:-help}"
+
+case "$task" in
+  setup)
+    pnpm install --frozen-lockfile
+    pnpm exec husky
+    pnpm exec playwright install ${CI:+--with-deps} chromium
+    ;;
+  dev) pnpm run dev ;;
+  build) pnpm run build ;;
+  test) pnpm run test ;;
+  verify)
+    if engineering-rules/scripts/light-checks.sh; then
+      echo "verify: only docs or workflows changed: light checks only, sonar-check not needed"
+      pnpm run verify:light
+    else
+      pnpm run verify
+    fi
+    ;;
+  help) sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//' ;;
+  *) echo "unknown task: $task" >&2; "$0" help >&2; exit 2 ;;
+esac

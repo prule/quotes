@@ -1,0 +1,46 @@
+{
+  "name": "quotes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily Motivation Quotes — static site of motivational quotes and success stories",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "engineering-rules/scripts/write-version.sh docs/version.json",
+    "lint": "oxlint --config .oxlintrc.json && prettier --check . && jscpd --config .jscpd.json . && shellcheck run",
+    "format": "oxlint --config .oxlintrc.json --fix && prettier --write .",
+    "test:unit": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test": "if [ -n \"$CI\" ]; then pnpm run lint; else pnpm run format && pnpm run lint; fi && pnpm run build && pnpm run test:unit && pnpm run test:e2e",
+    "verify:light": "prettier --check .",
+    "verify": "pnpm run lint && pnpm run build && pnpm audit --audit-level high && pnpm run test:unit && pnpm run test:e2e",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*": "prettier --write --ignore-unknown"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@serenity-js/assertions": "3.50.1",
+    "@serenity-js/console-reporter": "3.50.1",
+    "@serenity-js/core": "3.50.1",
+    "@serenity-js/playwright": "3.50.1",
+    "@serenity-js/playwright-test": "3.50.1",
+    "@serenity-js/web": "3.50.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "husky": "9.1.7",
+    "jscpd": "5.5.0",
+    "jsdom": "31.3.0",
+    "lint-staged": "17.7.1",
+    "oxlint": "1.100.0",
+    "prettier": "3.10.3",
+    "vitest": "5.1.2"
+  },
+  "packageManager": "pnpm@12.24.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "onFail": "error"
+    }
+  }
+}
