@@ -28,7 +28,7 @@ jobs:
           cache: pnpm
       - run: ./run setup
       - run: CI=true ./run verify
-      - run: npx @fission-ai/openspec validate --all --strict
+      - run: pnpm dlx @fission-ai/openspec@2.5.0 validate --all --strict
 
   deploy:
     needs: verify
