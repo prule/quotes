@@ -4,3 +4,4 @@ playwright-report/
 test-results/
 .scannerwork/
 docs/version.json
+logs/
