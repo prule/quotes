@@ -10,8 +10,8 @@
 
 ## Status
 
-| # | Outcome | Status | PR |
-| --- | --- | --- | --- |
+| #   | Outcome | Status | PR  |
+| --- | ------- | ------ | --- |
 
 No items yet.
 

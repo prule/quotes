@@ -1,0 +1,17 @@
+{
+  "threshold": 0,
+  "gitignore": true,
+  "reporters": ["console"],
+  "ignore": [
+    "**/engineering-rules/**",
+    "**/.agents/**",
+    "**/.claude/**",
+    "**/openspec/**",
+    "**/docs/stories/**",
+    "**/docs/*.json",
+    "**/e2e/**",
+    "**/tests/**",
+    "**/coverage/**",
+    "**/pnpm-lock.yaml"
+  ]
+}

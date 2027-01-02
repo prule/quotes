@@ -4,10 +4,10 @@ schema: spec-driven
 skillsScope: project
 
 context: |
-  Conventions: follow the rules in `engineering-rules/rules/` that `CLAUDE.md` loads. This
+  Conventions: follow the rules in `engineering-rules/rules/` that `AGENTS.md` loads. This
   block adds only what is specific to this product.
 
-  Product: `CLAUDE.md` and `README.md` describe it.
+  Product: `AGENTS.md` and `README.md` describe it.
 
 # Project context (optional)
 # This is shown to AI when creating artifacts.
@@ -34,5 +34,5 @@ rules:
   specs:
     - Every "We know it's done when" check of the backlog item is covered by at least one scenario.
   tasks:
-    - End with a task to run Verify (`CLAUDE.md`), then a task to tick once the draft PR's CI checks are green.
+    - End with a task to run `./run verify` and `sonar-check`, then a task to tick once the draft PR's CI checks are green.
     - tasks.md never edits `BACKLOG.md`. A follow-up goes in the design and the retro; the process steps in `engineering-rules/process/backlog-item.md` set the item's status.

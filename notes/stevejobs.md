@@ -32,9 +32,9 @@ Meanwhile, back at Apple, things were going from bad to worse without him.
 
 ---
 
-## The Moment Everything Changed: *Toy Story*
+## The Moment Everything Changed: _Toy Story_
 
-In a single week in November 1995, Pixar released its first major film, *Toy Story*, and simultaneously launched an IPO. The film was a cultural phenomenon. Buoyed by *Toy Story*'s success, Pixar's stock price closed at nearly double its initial offering, giving the company a market valuation of approximately $1.5 billion — marking the largest IPO of 1995.
+In a single week in November 1995, Pixar released its first major film, _Toy Story_, and simultaneously launched an IPO. The film was a cultural phenomenon. Buoyed by _Toy Story_'s success, Pixar's stock price closed at nearly double its initial offering, giving the company a market valuation of approximately $1.5 billion — marking the largest IPO of 1995.
 
 The IPO made Jobs a billionaire — not from Apple, but from Pixar. The man who had been laughed out of Silicon Valley had just become one of its biggest winners, through a company nobody else had wanted to touch.
 
@@ -54,7 +54,7 @@ When Jobs returned to Apple, he was a changed man. Under his renewed leadership,
 
 Pixar IPO'd in 1995 at a $161 million valuation. By 2006, when Disney bought Pixar for $7.4 billion, Jobs had become the largest individual Disney shareholder — not bad for someone who was fired.
 
-As Jobs himself reflected years later: *"It turned out that getting fired from Apple was the best thing that could have ever happened to me."*
+As Jobs himself reflected years later: _"It turned out that getting fired from Apple was the best thing that could have ever happened to me."_
 
 The failure wasn't a detour. It was the road.
 

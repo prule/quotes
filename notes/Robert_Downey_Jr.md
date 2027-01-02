@@ -10,7 +10,7 @@ From a young age, Downey was exposed to drugs. His father struggled with addicti
 
 It was a devastating foundation — and one that would take decades to dismantle.
 
-In 1987, Downey earned critical acclaim for his role as a drug-addicted rich boy in *Less Than Zero* — a performance so close to his own life it was almost confessional. Then came *Chaplin* in 1992, which earned him an Academy Award nomination for Best Actor. He was hailed as one of the finest talents of his generation.
+In 1987, Downey earned critical acclaim for his role as a drug-addicted rich boy in _Less Than Zero_ — a performance so close to his own life it was almost confessional. Then came _Chaplin_ in 1992, which earned him an Academy Award nomination for Best Actor. He was hailed as one of the finest talents of his generation.
 
 Behind the scenes, the addiction was tightening its grip.
 
@@ -22,7 +22,7 @@ The arrests started in 1996 and cascaded from there. By 1999, Downey was dressed
 
 Having already blagged his way through six rehab programmes and breached probation three times, he was sentenced to three years — and served one year in California State Prison.
 
-Released in 2000, he briefly clawed back some ground, winning a Golden Globe for *Ally McBeal*. Then came the arrest on Thanksgiving, barefoot and under the influence in a Palm Springs hotel. He was fired from *Ally McBeal*, broke, and his wife left him and took their son.
+Released in 2000, he briefly clawed back some ground, winning a Golden Globe for _Ally McBeal_. Then came the arrest on Thanksgiving, barefoot and under the influence in a Palm Springs hotel. He was fired from _Ally McBeal_, broke, and his wife left him and took their son.
 
 The industry had seen enough. It was almost impossible to get insurance for a convicted drug addict to work on a movie. The phone stopped ringing. Robert Downey Jr. — Oscar nominee, once called the finest actor of his generation — was effectively unemployable.
 
@@ -30,9 +30,9 @@ The industry had seen enough. It was almost impossible to get insurance for a co
 
 ## The Turning Point Nobody Saw Coming
 
-Recovery wasn't a single moment, but a slow, painful transformation. Downey credits several things: his wife Susan, whom he met on the set of *Gothika* in 2003, played a huge role in helping him stay clean. "She told me, 'This isn't going to work if you don't stop.' So I did." But it wasn't just love — it was also about reclaiming his own future. He got serious about therapy, martial arts, and meditation. He rebuilt trust one day at a time.
+Recovery wasn't a single moment, but a slow, painful transformation. Downey credits several things: his wife Susan, whom he met on the set of _Gothika_ in 2003, played a huge role in helping him stay clean. "She told me, 'This isn't going to work if you don't stop.' So I did." But it wasn't just love — it was also about reclaiming his own future. He got serious about therapy, martial arts, and meditation. He rebuilt trust one day at a time.
 
-Famously, Mel Gibson paid a liability insurance bond so Downey could star in 2003's *The Singing Detective*. From there, he inched back into the mainstream with films like *Zodiac*.
+Famously, Mel Gibson paid a liability insurance bond so Downey could star in 2003's _The Singing Detective_. From there, he inched back into the mainstream with films like _Zodiac_.
 
 Nobody was handing him anything. He was earning it back, brick by brick.
 
@@ -44,9 +44,9 @@ In 2008, Robert Downey Jr. became Iron Man — a role that would not only launch
 
 Marvel took a chance, and Downey delivered a performance that not only launched the MCU but also restored his reputation. Critics noted something electric in his portrayal — not just charisma, but the weight of a man who had actually been through something and come out the other side.
 
-Audiences didn't just watch *Iron Man*. They believed in him. Because the man in the suit had earned his redemption — not just on screen, but off.
+Audiences didn't just watch _Iron Man_. They believed in him. Because the man in the suit had earned his redemption — not just on screen, but off.
 
-He went on to star in ten Marvel Cinematic Universe films, from *Iron Man* (2008) to *Avengers: Endgame* (2019). Then, in 2023, his portrayal of Lewis Strauss in Christopher Nolan's *Oppenheimer* won him the Academy Award, Golden Globe, and BAFTA Award for Best Supporting Actor.
+He went on to star in ten Marvel Cinematic Universe films, from _Iron Man_ (2008) to _Avengers: Endgame_ (2019). Then, in 2023, his portrayal of Lewis Strauss in Christopher Nolan's _Oppenheimer_ won him the Academy Award, Golden Globe, and BAFTA Award for Best Supporting Actor.
 
 The Oscar he'd been nominated for in 1993 finally arrived — thirty years later.
 
@@ -60,7 +60,7 @@ He's used his platform to speak openly about addiction, forgiveness, and change.
 
 And he has never pretended the past didn't happen. He speaks about it openly, without shame and without softening — because the whole point of the story is that it was real.
 
-*"I think that the most you can hope for at the end of the day is that your regrets are manageable."* — Robert Downey Jr.
+_"I think that the most you can hope for at the end of the day is that your regrets are manageable."_ — Robert Downey Jr.
 
 ---
 

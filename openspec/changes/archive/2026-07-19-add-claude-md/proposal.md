@@ -15,9 +15,11 @@ The repository has no `CLAUDE.md`, so an AI coding agent must rediscover the pro
 ## Capabilities
 
 ### New Capabilities
+
 - `contributor-docs`: Root-level agent/contributor guidance (`CLAUDE.md`) describing the project's purpose, build/serve model, layout, and content conventions.
 
 ### Modified Capabilities
+
 <!-- None. -->
 
 ## Impact

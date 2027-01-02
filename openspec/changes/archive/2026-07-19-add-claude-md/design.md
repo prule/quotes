@@ -14,11 +14,13 @@ There is no existing `CLAUDE.md`, `AGENTS.md`, or contributor guide.
 ## Goals / Non-Goals
 
 **Goals:**
+
 - A single, concise root `CLAUDE.md` an agent can read in one pass.
 - Capture only non-obvious, durable conventions — not a restatement of what the code plainly shows.
 - Keep it short enough to stay maintained (roughly one screen).
 
 **Non-Goals:**
+
 - Duplicating README content verbatim (link/point instead).
 - Documenting every quote or story.
 - Adding lint/build/CI tooling or changing site behavior.

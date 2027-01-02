@@ -30,7 +30,7 @@ Then came the most remarkable sentence in the document: he vowed to "bid defianc
 
 Rather than destroy him, deafness transformed him.
 
-Emerging from that dark period, Beethoven entered what scholars call his "heroic" middle period — marked by bold, expansive works. In 1803, only months after admitting "I am cut off from everything that is dear and precious to me," Beethoven began sketching his Third Symphony, the *Eroica* — a work that represented a complete departure from classical symphonic tradition and established him as a revolutionary composer.
+Emerging from that dark period, Beethoven entered what scholars call his "heroic" middle period — marked by bold, expansive works. In 1803, only months after admitting "I am cut off from everything that is dear and precious to me," Beethoven began sketching his Third Symphony, the _Eroica_ — a work that represented a complete departure from classical symphonic tradition and established him as a revolutionary composer.
 
 To keep composing as his hearing faded, Beethoven developed extraordinary techniques to physically feel music. He held a pencil in his mouth and rested it against the piano so he could feel the vibrations against his lips. He even cut the legs off his pianos so that the sound resonated through the floor and into his body as he composed.
 
@@ -42,7 +42,7 @@ He changed lodgings constantly in Vienna — likely because his landlords grew f
 
 At the age of 40, Beethoven was completely deaf. Yet this was when he wrote his most famous symphony — Symphony No. 9.
 
-The Ninth was ground-breaking for several reasons: no previously-written symphony had the orchestral complexity and size of the piece; it was longer in duration than any other symphony ever written; and unlike any previous symphony, it included vocal soloists and a full choir in its final movement — the movement known as *Ode to Joy*.
+The Ninth was ground-breaking for several reasons: no previously-written symphony had the orchestral complexity and size of the piece; it was longer in duration than any other symphony ever written; and unlike any previous symphony, it included vocal soloists and a full choir in its final movement — the movement known as _Ode to Joy_.
 
 Relying entirely on his "inner ear," freed from the constraints of physical sound, Beethoven's imagination ran completely unanchored. Researchers studying his complete string quartets found that his compositional style grew richer and more complex as his deafness deepened — not weaker.
 
@@ -66,14 +66,14 @@ As music critic Alex Ross wrote: Beethoven "not only left his mark on all subseq
 
 A composer told he was too stupid to write music. A musician who lost the only sense his art required. A man who stood at the edge of despair and chose, instead, to compose.
 
-*"I will seize fate by the throat; it shall not bend or crush me completely."* — Ludwig van Beethoven
+_"I will seize fate by the throat; it shall not bend or crush me completely."_ — Ludwig van Beethoven
 
 ---
 
 ### References
 
 - [Ludwig van Beethoven – Wikipedia](https://en.wikipedia.org/wiki/Ludwig_van_Beethoven)
-- [Symphony No. 9 – Wikipedia](https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven))
+- [Symphony No. 9 – Wikipedia](<https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)>)
 - [The Brilliant, Deaf Ludwig van Beethoven – The Classical Station](https://theclassicalstation.org/news/classical-considerations-the-deafness-of-ludwig-van-beethoven/)
 - [The Whole Story of Beethoven's Deafness – California Symphony](https://www.californiasymphony.org/composer/beethoven/the-whole-story-of-beethovens-deafness/)
 - [How Did Beethoven Compose His 9th Symphony After Going Deaf – Open Culture](https://www.openculture.com/2017/03/how-did-beethoven-compose-his-9th-symphony-after-he-went-completely-deaf.html)

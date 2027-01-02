@@ -12,9 +12,11 @@ The site (`www.dailymotivationquotes.com`) currently has no way to measure traff
 ## Capabilities
 
 ### New Capabilities
+
 - `web-analytics`: Client-side page-view tracking on all published HTML pages via the Cloudflare Web Analytics beacon, with no cookies and no personal data collected.
 
 ### Modified Capabilities
+
 <!-- None: no existing spec requirements change. -->
 
 ## Impact
